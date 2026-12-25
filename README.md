@@ -1,4 +1,6 @@
-# Network Intrusion Detection (NSL-KDD)
+# Network Intrusion Detection with Machine Learning
+
+[![tests](https://github.com/marwa20001/network-intrusion-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/marwa20001/network-intrusion-detection/actions/workflows/tests.yml)
 
 A machine-learning intrusion detection system for network connection records, with an evaluation that shows the gap many IDS papers hide: **models that score 99.9% in cross-validation drop to about 80% on the official test set**, mainly because the test set contains attack types the model never saw.
 
