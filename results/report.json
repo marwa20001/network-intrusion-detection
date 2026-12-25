@@ -1,0 +1,308 @@
+{
+  "train_rows": 125973,
+  "test_rows": 22544,
+  "train_class_counts": {
+    "normal": 67343,
+    "DoS": 45927,
+    "Probe": 11656,
+    "R2L": 995,
+    "U2R": 52
+  },
+  "test_class_counts": {
+    "normal": 9711,
+    "DoS": 7460,
+    "R2L": 2752,
+    "Probe": 2421,
+    "U2R": 200
+  },
+  "binary": {
+    "logistic_regression": {
+      "accuracy": 0.7464070262597587,
+      "precision": 0.9136247384329226,
+      "recall_detection_rate": 0.6124055170264163,
+      "f1": 0.7332866806624679,
+      "false_positive_rate": 0.07651117289671507,
+      "roc_auc": 0.7957929378391873,
+      "train_cv_f1_mean": 0.9832422456283565,
+      "novel_attack_records": 3750,
+      "novel_attack_types": [
+        "apache2",
+        "httptunnel",
+        "mailbomb",
+        "mscan",
+        "named",
+        "processtable",
+        "ps",
+        "saint",
+        "sendmail",
+        "snmpgetattack",
+        "snmpguess",
+        "sqlattack",
+        "udpstorm",
+        "worm",
+        "xlock",
+        "xsnoop",
+        "xterm"
+      ],
+      "detection_rate_novel": 0.26266666666666666,
+      "detection_rate_known": 0.7567984146207201,
+      "fit_seconds": 12.2
+    },
+    "random_forest": {
+      "accuracy": 0.7676543647977289,
+      "precision": 0.967269595176572,
+      "recall_detection_rate": 0.6125613652302657,
+      "f1": 0.7500954198473282,
+      "false_positive_rate": 0.027391617753063535,
+      "roc_auc": 0.9676498945448819,
+      "train_cv_f1_mean": 0.9983014942142502,
+      "novel_attack_records": 3750,
+      "novel_attack_types": [
+        "apache2",
+        "httptunnel",
+        "mailbomb",
+        "mscan",
+        "named",
+        "processtable",
+        "ps",
+        "saint",
+        "sendmail",
+        "snmpgetattack",
+        "snmpguess",
+        "sqlattack",
+        "udpstorm",
+        "worm",
+        "xlock",
+        "xsnoop",
+        "xterm"
+      ],
+      "detection_rate_novel": 0.23226666666666668,
+      "detection_rate_known": 0.7695695254871738,
+      "fit_seconds": 19.4
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8006564939673527,
+      "precision": 0.9689573726240018,
+      "recall_detection_rate": 0.6713161380815086,
+      "f1": 0.7931320198858406,
+      "false_positive_rate": 0.02842137781896818,
+      "roc_auc": 0.9628818398349887,
+      "train_cv_f1_mean": 0.9989934271699958,
+      "novel_attack_records": 3750,
+      "novel_attack_types": [
+        "apache2",
+        "httptunnel",
+        "mailbomb",
+        "mscan",
+        "named",
+        "processtable",
+        "ps",
+        "saint",
+        "sendmail",
+        "snmpgetattack",
+        "snmpguess",
+        "sqlattack",
+        "udpstorm",
+        "worm",
+        "xlock",
+        "xsnoop",
+        "xterm"
+      ],
+      "detection_rate_novel": 0.412,
+      "detection_rate_known": 0.7783771881536937,
+      "fit_seconds": 13.5
+    }
+  },
+  "multiclass": {
+    "logistic_regression": {
+      "per_class_recall": {
+        "normal": 0.9039233858510967,
+        "DoS": 0.7963806970509384,
+        "Probe": 0.7802560925237505,
+        "R2L": 0.22638081395348839,
+        "U2R": 0.175
+      },
+      "per_class_precision": {
+        "normal": 0.7059675084445874,
+        "DoS": 0.961949481865285,
+        "Probe": 0.6665490472829922,
+        "R2L": 0.7470023980815348,
+        "U2R": 0.13157894736842105
+      },
+      "macro_f1": 0.5761512180123012,
+      "confusion_matrix": {
+        "labels": [
+          "normal",
+          "DoS",
+          "Probe",
+          "R2L",
+          "U2R"
+        ],
+        "matrix": [
+          [
+            8778,
+            74,
+            721,
+            73,
+            65
+          ],
+          [
+            1237,
+            5941,
+            136,
+            7,
+            139
+          ],
+          [
+            261,
+            159,
+            1889,
+            110,
+            2
+          ],
+          [
+            2016,
+            0,
+            88,
+            623,
+            25
+          ],
+          [
+            142,
+            2,
+            0,
+            21,
+            35
+          ]
+        ]
+      }
+    },
+    "random_forest": {
+      "per_class_recall": {
+        "normal": 0.972505406240346,
+        "DoS": 0.7683646112600536,
+        "Probe": 0.6245353159851301,
+        "R2L": 0.05704941860465116,
+        "U2R": 0.025
+      },
+      "per_class_precision": {
+        "normal": 0.6461412151067324,
+        "DoS": 0.9609388097233864,
+        "Probe": 0.8461108002238389,
+        "R2L": 0.9573170731707317,
+        "U2R": 0.4166666666666667
+      },
+      "macro_f1": 0.5007666485369965,
+      "confusion_matrix": {
+        "labels": [
+          "normal",
+          "DoS",
+          "Probe",
+          "R2L",
+          "U2R"
+        ],
+        "matrix": [
+          [
+            9444,
+            67,
+            195,
+            3,
+            2
+          ],
+          [
+            1660,
+            5732,
+            68,
+            0,
+            0
+          ],
+          [
+            743,
+            166,
+            1512,
+            0,
+            0
+          ],
+          [
+            2587,
+            0,
+            3,
+            157,
+            5
+          ],
+          [
+            182,
+            0,
+            9,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    "gradient_boosting": {
+      "per_class_recall": {
+        "normal": 0.9718875502008032,
+        "DoS": 0.7847184986595174,
+        "Probe": 0.74514663362247,
+        "R2L": 0.2623546511627907,
+        "U2R": 0.085
+      },
+      "per_class_precision": {
+        "normal": 0.6986453475460804,
+        "DoS": 0.9621959237343852,
+        "Probe": 0.8226174190606476,
+        "R2L": 0.989041095890411,
+        "U2R": 0.6071428571428571
+      },
+      "macro_f1": 0.6046313279234219,
+      "confusion_matrix": {
+        "labels": [
+          "normal",
+          "DoS",
+          "Probe",
+          "R2L",
+          "U2R"
+        ],
+        "matrix": [
+          [
+            9438,
+            62,
+            208,
+            1,
+            2
+          ],
+          [
+            1437,
+            5854,
+            169,
+            0,
+            0
+          ],
+          [
+            446,
+            168,
+            1804,
+            3,
+            0
+          ],
+          [
+            2015,
+            0,
+            6,
+            722,
+            9
+          ],
+          [
+            173,
+            0,
+            6,
+            4,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "saved_model": "gradient_boosting"
+}
