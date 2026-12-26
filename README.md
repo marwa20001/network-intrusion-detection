@@ -6,7 +6,7 @@ A machine-learning intrusion detection system for network connection records, wi
 
 ## Data
 
-[NSL-KDD](https://www.unb.ca/cic/datasets/nsl.html) (Tavallaee et al., 2009), the de-duplicated successor of KDD Cup 99. Each record is one connection with 41 features (protocol, service, TCP flag, byte counts, error rates, host-based traffic statistics). The scripts download the files from a public GitHub mirror on first run.
+[NSL-KDD](https://www.unb.ca/cic/datasets/nsl.html) (Tavallaee et al., 2009), the de-duplicated successor of KDD Cup 99. Each record is one connection with 41 features (protocol, service, TCP flag, byte counts, error rates, host-based traffic statistics). The scripts download the files from a public GitHub mirror of the official release on first run; the data is not committed here. The dataset belongs to the Canadian Institute for Cybersecurity, University of New Brunswick: see its official page for the terms of use, and cite the paper below when you use it.
 
 | Split | Records | Normal | DoS | Probe | R2L | U2R |
 |---|---|---|---|---|---|---|
